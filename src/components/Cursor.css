@@ -78,6 +78,11 @@
   opacity: 1;
 }
 
+.cursor--demo .cursor__label {
+  opacity: 1;
+  color: var(--color-green-dark);
+}
+
 /* Only show cursor on fine-pointer devices */
 @media (pointer: coarse) {
   .cursor {

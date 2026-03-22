@@ -117,3 +117,22 @@
 .demo__step-dot.active {
   background: var(--color-green);
 }
+
+.demo__select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.demo__select-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-green);
+}
+
+.demo__stat {
+  margin-right: 1rem;
+  display: inline-block;
+}

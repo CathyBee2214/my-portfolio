@@ -33,7 +33,7 @@ export default function IdeaDemo2() {
         <div className="demo__output">
           <strong>Triage complete.</strong><br />
           {Object.entries(counts).map(([cat, n]) => (
-            <span key={cat} style={{ marginRight: '1rem' }}>{cat}: {n}</span>
+            <span key={cat} className="demo__stat">{cat}: {n}</span>
           ))}
         </div>
         <button className="demo__btn demo__btn--secondary" onClick={() => { setCurrent(0); setTagged({}) }}>

@@ -1,12 +1,16 @@
 import './index.css'
+import Cursor from './components/Cursor'
 
 function App() {
   return (
-    <div className="app">
-      <p style={{ padding: '2rem', fontFamily: 'var(--font-heading)' }}>
-        Portfolio — tokens loaded
-      </p>
-    </div>
+    <>
+      <Cursor />
+      <div className="app">
+        <p style={{ padding: '2rem', fontFamily: 'var(--font-heading)' }}>
+          Portfolio — cursor active
+        </p>
+      </div>
+    </>
   )
 }
 

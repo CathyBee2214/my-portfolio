@@ -1,0 +1,86 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.cursor__dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-green);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width var(--transition-fast), height var(--transition-fast), background-color var(--transition-fast);
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.cursor__ring {
+  position: fixed;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid var(--color-green);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width var(--transition-med), height var(--transition-med), border-color var(--transition-med), opacity var(--transition-med);
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+.cursor__label {
+  position: fixed;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-green-dark);
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity var(--transition-fast);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(16px, -50%);
+}
+
+/* Interactive state */
+.cursor--interactive .cursor__dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-gold);
+}
+
+.cursor--interactive .cursor__ring {
+  width: 52px;
+  height: 52px;
+  border-color: var(--color-gold);
+  opacity: 0.9;
+}
+
+.cursor--interactive .cursor__label {
+  opacity: 1;
+}
+
+/* Demo state */
+.cursor--demo .cursor__dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-green-dark);
+}
+
+.cursor--demo .cursor__ring {
+  width: 64px;
+  height: 64px;
+  border-color: var(--color-green-dark);
+  opacity: 1;
+}
+
+/* Only show cursor on fine-pointer devices */
+@media (pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}

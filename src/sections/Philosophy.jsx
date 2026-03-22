@@ -24,24 +24,35 @@ const MANTRAS = [
   },
 ]
 
-export default function Philosophy() {
+function MantraItem({ mantra, index }) {
   const ref = useScrollReveal()
+  return (
+    <div
+      className="philosophy__mantra reveal"
+      ref={ref}
+      style={{ '--delay': `${index * 100}ms` }}
+    >
+      <span className="philosophy__mantra-num" aria-hidden="true">
+        0{index + 1}
+      </span>
+      <div>
+        <p className="philosophy__mantra-text">{mantra.text}</p>
+        <p className="philosophy__mantra-sub">{mantra.sub}</p>
+      </div>
+    </div>
+  )
+}
+
+export default function Philosophy() {
+  const labelRef = useScrollReveal()
 
   return (
     <section id="philosophy" aria-label="philosophy">
       <div className="section-container philosophy">
-        <p className="philosophy__label">Philosophy</p>
-        <div className="philosophy__mantras reveal" ref={ref}>
+        <p className="philosophy__label reveal" ref={labelRef}>Philosophy</p>
+        <div className="philosophy__mantras">
           {MANTRAS.map((mantra, i) => (
-            <div key={i} className="philosophy__mantra">
-              <span className="philosophy__mantra-num" aria-hidden="true">
-                0{i + 1}
-              </span>
-              <div>
-                <p className="philosophy__mantra-text">{mantra.text}</p>
-                <p className="philosophy__mantra-sub">{mantra.sub}</p>
-              </div>
-            </div>
+            <MantraItem key={i} mantra={mantra} index={i} />
           ))}
         </div>
       </div>

@@ -1,7 +1,10 @@
+import { render } from '@testing-library/react'
 import { describe, it, expect } from 'vitest'
+import App from '../App'
 
-describe('smoke', () => {
-  it('test setup works', () => {
-    expect(true).toBe(true)
+describe('App', () => {
+  it('renders without crashing', () => {
+    const { container } = render(<App />)
+    expect(container.firstChild).toBeInTheDocument()
   })
 })

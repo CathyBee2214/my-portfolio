@@ -335,7 +335,7 @@ Section title: **Let's Connect** *(or keep existing)*
 
 **Phone:** (716) 986-2553
 **Email:** catherine-bautista@hotmail.com
-**LinkedIn:** include LinkedIn link (use placeholder URL if not provided; do not invent a URL)
+**LinkedIn:** https://www.linkedin.com/in/catherine-a-bautista/
 
 **Implementation notes:**
 - Update `Contact.jsx` with real contact info.

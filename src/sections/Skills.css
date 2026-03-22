@@ -32,6 +32,7 @@
   border-radius: 2px;
   padding: 2rem;
   transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+  transition-delay: var(--delay, 0ms);
 }
 
 .skills__category:hover {
@@ -89,6 +90,7 @@
 
 .skills__item-fill {
   height: 100%;
+  width: var(--level, 100%);
   background: var(--color-green);
   border-radius: 100px;
   transform: scaleX(0);

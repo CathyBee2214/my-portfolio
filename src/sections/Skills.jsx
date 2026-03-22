@@ -72,7 +72,7 @@ function SkillCategory({ cat, delay }) {
     <div
       className="skills__category reveal"
       ref={ref}
-      style={{ transitionDelay: `${delay}ms` }}
+      style={{ '--delay': `${delay}ms` }}
       data-cursor="interactive"
       data-cursor-label="hover"
     >
@@ -85,7 +85,7 @@ function SkillCategory({ cat, delay }) {
             <div className="skills__item-bar" role="presentation">
               <div
                 className="skills__item-fill"
-                style={{ width: `${item.level * 100}%` }}
+                style={{ '--level': `${item.level * 100}%` }}
               />
             </div>
           </div>

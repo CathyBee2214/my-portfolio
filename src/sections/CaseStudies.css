@@ -1,0 +1,129 @@
+.case-studies {
+  background: var(--color-green-tint);
+}
+
+.case-studies__header {
+  margin-bottom: 4rem;
+}
+
+.case-studies__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  margin-bottom: 0.75rem;
+}
+
+.case-studies__heading {
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  letter-spacing: -0.02em;
+}
+
+.case-studies__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.case-study__card {
+  background: white;
+  border: 1px solid var(--color-green-tint);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.case-study__card:hover {
+  border-color: var(--color-green);
+  box-shadow: 0 8px 40px rgba(51, 129, 47, 0.09);
+  transform: translateY(-3px);
+}
+
+.case-study__card-top {
+  padding: 2rem;
+  cursor: pointer;
+}
+
+.case-study__tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: white;
+  background: var(--color-green);
+  padding: 3px 10px;
+  border-radius: 2px;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.case-study__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.5rem;
+}
+
+.case-study__hook {
+  font-size: 0.9rem;
+  opacity: 0.6;
+  line-height: 1.65;
+}
+
+.case-study__breakdown {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+}
+
+.case-study__card[aria-expanded="true"] .case-study__breakdown {
+  max-height: 600px;
+}
+
+.case-study__breakdown-inner {
+  padding: 0 2rem 2rem;
+  border-top: 1px solid var(--color-green-tint);
+  display: grid;
+  gap: 1.25rem;
+  padding-top: 1.5rem;
+}
+
+.case-study__step {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.case-study__step-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  padding-top: 3px;
+}
+
+.case-study__step-text {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  opacity: 0.72;
+}
+
+.case-study__toggle {
+  padding: 0.9rem 2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--color-green);
+  border-top: 1px solid var(--color-green-tint);
+  cursor: pointer;
+  transition: color var(--transition-fast), background var(--transition-fast);
+  user-select: none;
+}
+
+.case-study__toggle:hover {
+  background: var(--color-green-tint);
+}

@@ -1,0 +1,6 @@
+IMPORTANT: Replace this file with your real resume.
+
+Place your resume PDF at: public/resume.pdf
+
+It will be served at /resume.pdf and is downloaded from the Contact section.
+The file must be named exactly: resume.pdf

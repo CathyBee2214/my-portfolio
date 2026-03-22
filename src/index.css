@@ -7,7 +7,7 @@
   --color-green-tint: #EAF2E9;
   --color-gold: #C9892A;
 
-  /* Typography */
+  /* Typography — body and headings both use DM Sans; accent moments use --font-accent (Lora) */
   --font-heading: 'DM Sans', sans-serif;
   --font-body: 'DM Sans', sans-serif;
   --font-accent: 'Lora', serif;
@@ -30,7 +30,16 @@
 
 html {
   scroll-behavior: smooth;
-  cursor: none;
+}
+
+@media (pointer: fine) {
+  html {
+    cursor: none;
+  }
+
+  a, button, [role="button"], [data-interactive] {
+    cursor: none;
+  }
 }
 
 body {
@@ -39,10 +48,6 @@ body {
   font-family: var(--font-body);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-}
-
-a, button, [role="button"], [data-interactive] {
-  cursor: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -72,4 +77,16 @@ img {
 .reveal.visible {
   opacity: 1;
   transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }

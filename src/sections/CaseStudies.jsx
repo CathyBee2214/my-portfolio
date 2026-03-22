@@ -77,7 +77,14 @@ function CaseStudyCard({ cs, isExpanded, onToggle, delay }) {
       data-cursor="interactive"
       data-cursor-label={isExpanded ? 'close' : 'explore'}
     >
-      <div className="case-study__card-top" onClick={onToggle}>
+      <div
+        className="case-study__card-top"
+        onClick={onToggle}
+        role="button"
+        tabIndex={0}
+        onKeyDown={(e) => e.key === 'Enter' && onToggle()}
+        aria-label={`${cs.tag}: ${cs.title} — click to ${isExpanded ? 'collapse' : 'expand'}`}
+      >
         <span className="case-study__tag">{cs.tag}</span>
         <h3 className="case-study__title">{cs.title}</h3>
         <p className="case-study__hook">{cs.hook}</p>

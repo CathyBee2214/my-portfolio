@@ -1,15 +1,17 @@
 import './index.css'
 import Cursor from './components/Cursor'
+import Nav from './components/Nav'
 
 function App() {
   return (
     <>
       <Cursor />
-      <div className="app">
-        <p style={{ padding: '2rem', fontFamily: 'var(--font-heading)' }}>
-          Portfolio — cursor active
-        </p>
-      </div>
+      <Nav />
+      <main>
+        <div style={{ paddingTop: '100px', padding: '100px 40px' }}>
+          <p>Sections coming soon</p>
+        </div>
+      </main>
     </>
   )
 }

@@ -3,24 +3,20 @@ import './Philosophy.css'
 
 const MANTRAS = [
   {
-    text: 'Fall in love with the problem, not the solution.',
-    sub: 'Solutions age. Problems persist. Stay anchored to what users actually need.',
+    text: 'Turn complexity into clarity by starting with real user problems, learning quickly, and building products that empower people to move forward with confidence.',
+    sub: 'The best product work starts with honesty about what users actually need — not what\'s easiest to build.',
   },
   {
-    text: 'Clarity is a product feature.',
-    sub: 'If users are confused, the product failed — not the user.',
+    text: 'Enterprise thinking isn\'t a constraint — it\'s a design input. The best products work inside the system, not around it.',
+    sub: 'Compliance, risk, and org structure shape what ships. Treat them as product requirements, not obstacles.',
   },
   {
-    text: 'Ship to learn, not to launch.',
-    sub: 'The best roadmap is built from real usage data, not guesses.',
+    text: 'Operational rigor is a product skill. Feedback loops, intake design, and delivery tracking are features, not overhead.',
+    sub: 'The infrastructure around a product often determines whether it succeeds or dies after launch.',
   },
   {
-    text: 'Say no to protect the yes.',
-    sub: 'Focus is a strategy. Every yes to something mediocre is a no to something great.',
-  },
-  {
-    text: 'The best PM is invisible at launch.',
-    sub: 'Great product leadership shows in team confidence and clean execution.',
+    text: 'The best cross-functional work happens when everyone understands the user problem first and the org chart second.',
+    sub: 'Alignment around outcomes beats alignment around process. Start with the problem, not the RACI.',
   },
 ]
 

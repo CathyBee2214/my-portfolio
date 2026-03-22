@@ -70,10 +70,9 @@ function CaseStudyCard({ cs, isExpanded, onToggle, delay }) {
 
   return (
     <article
-      className="case-study__card reveal"
+      className={`case-study__card reveal${isExpanded ? ' expanded' : ''}`}
       ref={ref}
       style={{ transitionDelay: `${delay}ms` }}
-      aria-expanded={isExpanded}
       data-cursor="interactive"
       data-cursor-label={isExpanded ? 'close' : 'explore'}
     >
@@ -82,7 +81,8 @@ function CaseStudyCard({ cs, isExpanded, onToggle, delay }) {
         onClick={onToggle}
         role="button"
         tabIndex={0}
-        onKeyDown={(e) => e.key === 'Enter' && onToggle()}
+        onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onToggle()}
+        aria-expanded={isExpanded}
         aria-label={`${cs.tag}: ${cs.title} — click to ${isExpanded ? 'collapse' : 'expand'}`}
       >
         <span className="case-study__tag">{cs.tag}</span>
@@ -111,7 +111,8 @@ function CaseStudyCard({ cs, isExpanded, onToggle, delay }) {
         onClick={onToggle}
         role="button"
         tabIndex={0}
-        onKeyDown={(e) => e.key === 'Enter' && onToggle()}
+        onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onToggle()}
+        aria-expanded={isExpanded}
         aria-label={isExpanded ? 'Collapse case study' : 'Read breakdown'}
       >
         {isExpanded ? 'Collapse ↑' : 'Read breakdown ↓'}

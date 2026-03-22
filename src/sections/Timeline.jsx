@@ -73,7 +73,7 @@ function TimelineCard({ item, isExpanded, onToggle, delay }) {
       role="button"
       aria-expanded={isExpanded}
       tabIndex={0}
-      onKeyDown={(e) => e.key === 'Enter' && onToggle()}
+      onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onToggle()}
     >
       <div className="timeline__card-header">
         <div>

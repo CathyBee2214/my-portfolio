@@ -1,12 +1,13 @@
 import useScrollReveal from '../hooks/useScrollReveal'
 import './Contact.css'
 
-// Replace these with your real contact details before going live
 const CONTACT = {
-  phone: '+1 (555) 000-0000',
-  phoneHref: 'tel:+15550000000',
-  email: 'your@email.com',
-  emailHref: 'mailto:your@email.com',
+  phone: '(716) 986-2553',
+  phoneHref: 'tel:+17169862553',
+  email: 'catherine-bautista@hotmail.com',
+  emailHref: 'mailto:catherine-bautista@hotmail.com',
+  linkedin: 'linkedin.com/in/catherine-a-bautista',
+  linkedinHref: 'https://www.linkedin.com/in/catherine-a-bautista/',
 }
 
 export default function Contact() {
@@ -48,6 +49,22 @@ export default function Contact() {
               <div className="contact__link-text">
                 <p className="contact__link-label">Email</p>
                 <p className="contact__link-value">{CONTACT.email}</p>
+              </div>
+              <span className="contact__link-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a
+              href={CONTACT.linkedinHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact__link"
+              data-cursor="interactive"
+              data-cursor-label="connect"
+            >
+              <div className="contact__link-icon" aria-hidden="true">💼</div>
+              <div className="contact__link-text">
+                <p className="contact__link-label">LinkedIn</p>
+                <p className="contact__link-value">{CONTACT.linkedin}</p>
               </div>
               <span className="contact__link-arrow" aria-hidden="true">→</span>
             </a>

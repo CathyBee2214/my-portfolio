@@ -5,27 +5,52 @@ import './Timeline.css'
 const ROLES = [
   {
     id: 1,
-    role: 'Senior Product Manager',
-    company: 'Company Name',
-    dates: '2022 — Present',
-    summary: 'Led 0-to-1 development of a core product. Drove significant improvements in user activation and retention.',
-    detail: 'Replace with your full description: what you built, how you led, what outcomes you drove. Be specific — metrics, team size, scope, key decisions made.',
+    role: 'Product & Program Operations Manager',
+    company: 'American Express',
+    dates: '2023 – Present',
+    summary: 'Architect dual-system product operations platform used by 500+ users across 20 business units.',
+    bullets: [
+      'Architect dual-system product operations platform using Power Platform — real-time monitoring, user feedback, and stakeholder collaboration for 500+ users across 20 business units.',
+      'Own operational framework for 400+ concurrent strategic initiatives spanning new products, real estate, technology, and compliance; achieved 93% milestone success rate.',
+      'Lead cross-functional intake mechanism for enterprise initiatives with automated risk scoring (impact × likelihood of failure) to provide leadership instant portfolio visibility.',
+      'Drive without authority across business, design, tech, risk, and compliance stakeholders to align on delivery strategy and unblock execution.',
+    ],
   },
   {
     id: 2,
-    role: 'Product Manager',
-    company: 'Company Name',
-    dates: '2020 — 2022',
-    summary: 'Owned the core feature roadmap. Launched multiple features serving hundreds of thousands of users.',
-    detail: 'Replace with your full description.',
+    role: 'Senior Associate, Data & Analytics',
+    company: 'KPMG',
+    dates: '2022 – 2023',
+    summary: 'Designed Power BI dashboards and automated reporting workflows for financial services clients.',
+    bullets: [
+      'Designed Power BI dashboards and automated reporting workflows, improving operational efficiency 30%.',
+      'Introduced data visualization techniques enabling stakeholders to interpret complex financial data for risk assessment and scoping.',
+      'Partnered with engagement leads to translate analytical findings into strategic recommendations for financial services clients.',
+    ],
   },
   {
     id: 3,
-    role: 'Associate Product Manager',
-    company: 'Company Name',
-    dates: '2018 — 2020',
-    summary: 'Began PM career building consumer products. Learned to lead without authority and drive through influence.',
-    detail: 'Replace with your full description.',
+    role: 'Associate, Advisory',
+    company: 'KPMG',
+    dates: '2021 – 2022',
+    summary: 'Conducted operational audits across financial services, insurance, and fintech clients.',
+    bullets: [
+      'Conducted operational audits across financial services, insurance, and fintech clients — identifying control gaps and recommending remediation.',
+      'Built process documentation and workflow maps that reduced onboarding time for new team members by 25%.',
+      'Supported internal control testing and risk assessment for clients with $1B+ in assets under management.',
+    ],
+  },
+  {
+    id: 4,
+    role: 'Audit Associate',
+    company: 'KPMG',
+    dates: '2020 – 2021',
+    summary: 'Executed financial statement audits for public and private clients in banking and fintech.',
+    bullets: [
+      'Executed financial statement audits for public and private clients in banking, asset management, and fintech.',
+      'Coordinated cross-functional audit teams and client documentation across 8+ concurrent engagements.',
+      'Identified material weaknesses and communicated findings to senior management and audit committees.',
+    ],
   },
 ]
 
@@ -85,7 +110,11 @@ function TimelineCard({ item, isExpanded, onToggle, delay }) {
       <p className="timeline__summary">{item.summary}</p>
       <p className="timeline__expand-hint">{isExpanded ? 'Collapse ↑' : 'Read more ↓'}</p>
       <div className="timeline__detail">
-        <p className="timeline__detail-text">{item.detail}</p>
+        <ul className="timeline__bullets">
+          {item.bullets.map((bullet, i) => (
+            <li key={i} className="timeline__bullet">{bullet}</li>
+          ))}
+        </ul>
       </div>
     </article>
   )

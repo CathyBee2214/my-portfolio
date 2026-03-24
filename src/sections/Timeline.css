@@ -134,3 +134,29 @@
 .timeline__card:hover .timeline__expand-hint {
   opacity: 1;
 }
+
+.timeline__bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.timeline__bullet {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  opacity: 0.72;
+  padding-left: 1.25rem;
+  position: relative;
+}
+
+.timeline__bullet::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--color-green);
+  opacity: 0.6;
+  font-size: 0.8rem;
+}

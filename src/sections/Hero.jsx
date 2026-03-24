@@ -13,21 +13,21 @@ const TICKER_ITEMS = [
   'Bold Bets',
 ]
 
-// Duplicate for seamless infinite loop
 const TICKER_DOUBLED = [...TICKER_ITEMS, ...TICKER_ITEMS]
 
 export default function Hero() {
   return (
     <section id="hero" className="hero" aria-label="hero">
       <div className="hero__content">
-        <p className="hero__eyebrow">Product Manager</p>
+        <p className="hero__eyebrow">Financial Services · Product · Risk · Data · Strategy</p>
         <h1 className="hero__headline">
-          I build products<br />
-          people <em>actually</em> want.
+          Built on audit rigor.<br />
+          Sharpened by data.<br />
+          Ready to lead what's next.
         </h1>
         <p className="hero__subtitle">
-          Obsessed with the gap between user problems and elegant solutions.
-          I turn ambiguity into roadmaps and ideas into shipped products.
+          KPMG trained. AmEx tested. Fluent in the language of risk, product,
+          data, and people — I build things that matter and lead teams that deliver.
         </p>
         <a
           href="#about"

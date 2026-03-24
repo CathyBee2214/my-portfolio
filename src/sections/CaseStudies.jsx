@@ -5,33 +5,21 @@ import './CaseStudies.css'
 const CASE_STUDIES = [
   {
     id: 1,
-    tag: 'Mobile · 0 to 1',
-    title: 'Case Study Title One',
-    hook: 'One line hook — what was the challenge and why it mattered.',
-    problem: 'Replace: Describe the user problem. Who was affected and how you discovered it.',
-    insight: 'Replace: What non-obvious insight unlocked the solution?',
-    solution: 'Replace: What did you build? How did you prioritize and scope it?',
-    outcome: 'Replace: What happened after launch? Specific metrics or behavioral change.',
+    tags: 'Power Platform · Operations · 0-to-1',
+    name: 'Enterprise Initiative Tracker',
+    subtitle: 'AmEx · Internal Platform · 2024',
+    problem: 'Enterprise initiatives were scattered and untracked across 20+ business units. Leadership had no real-time visibility into delivery risk — decisions were made on gut feel and stale status reports.',
+    solution: 'Architected a dual-platform operations system on Power Platform. Centralized intake with automated risk scoring (impact × likelihood of failure). Role-based access, real-time monitoring dashboards, and stakeholder collaboration tools embedded in the workflow.',
+    impact: '400+ concurrent initiatives managed with 93% milestone success rate. 500+ daily active users across 20 business units. Leadership now has real-time portfolio visibility for the first time.',
   },
   {
     id: 2,
-    tag: 'Platform · Growth',
-    title: 'Case Study Title Two',
-    hook: 'One line hook.',
-    problem: 'Replace with your real content.',
-    insight: 'Replace with your real content.',
-    solution: 'Replace with your real content.',
-    outcome: 'Replace with your real content.',
-  },
-  {
-    id: 3,
-    tag: 'B2B · Retention',
-    title: 'Case Study Title Three',
-    hook: 'One line hook.',
-    problem: 'Replace with your real content.',
-    insight: 'Replace with your real content.',
-    solution: 'Replace with your real content.',
-    outcome: 'Replace with your real content.',
+    tags: 'Power Platform · Feedback Systems · Product Ops',
+    name: 'Product Feedback & Monitoring Hub',
+    subtitle: 'AmEx · Internal Platform · 2023',
+    problem: 'No structured mechanism for product teams to collect user feedback or track adoption metrics across the portfolio. Product decisions were based on anecdote, not data.',
+    solution: 'Built an integrated feedback loop and monitoring system embedded into the operations platform. Automated user feedback collection, synthesized signals into actionable reports, and gave PMs a single pane of glass for product health.',
+    impact: 'Enabled data-driven product decisions for 500+ users. Feedback loop reduced decision lag from weeks to days. PM team now runs weekly product health reviews using the hub.',
   },
 ]
 
@@ -42,11 +30,11 @@ export default function CaseStudies() {
   const toggle = (id) => setExpanded((prev) => (prev === id ? null : id))
 
   return (
-    <section id="case-studies" aria-label="case studies">
+    <section id="case-studies" aria-label="what I've built">
       <div className="section-container case-studies">
         <div className="case-studies__header reveal" ref={headerRef}>
-          <p className="case-studies__label">Case Studies</p>
-          <h2 className="case-studies__heading">Problems I've solved.</h2>
+          <p className="case-studies__label">What I've Built</p>
+          <h2 className="case-studies__heading">Products that shipped.</h2>
         </div>
 
         <div className="case-studies__grid">
@@ -83,20 +71,19 @@ function CaseStudyCard({ cs, isExpanded, onToggle, delay }) {
         tabIndex={0}
         onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onToggle()}
         aria-expanded={isExpanded}
-        aria-label={`${cs.tag}: ${cs.title} — click to ${isExpanded ? 'collapse' : 'expand'}`}
+        aria-label={`${cs.tags}: ${cs.name} — click to ${isExpanded ? 'collapse' : 'expand'}`}
       >
-        <span className="case-study__tag">{cs.tag}</span>
-        <h3 className="case-study__title">{cs.title}</h3>
-        <p className="case-study__hook">{cs.hook}</p>
+        <span className="case-study__tag">{cs.tags}</span>
+        <h3 className="case-study__title">{cs.name}</h3>
+        <p className="case-study__hook">{cs.subtitle}</p>
       </div>
 
       <div className="case-study__breakdown">
         <div className="case-study__breakdown-inner">
           {[
             { label: 'Problem', text: cs.problem },
-            { label: 'Insight', text: cs.insight },
             { label: 'Solution', text: cs.solution },
-            { label: 'Outcome', text: cs.outcome },
+            { label: 'Impact', text: cs.impact },
           ].map(({ label, text }) => (
             <div key={label} className="case-study__step">
               <span className="case-study__step-label">{label}</span>

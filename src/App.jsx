@@ -6,8 +6,10 @@ import About from './sections/About'
 import Timeline from './sections/Timeline'
 import CaseStudies from './sections/CaseStudies'
 import Ideas from './sections/Ideas'
+import Leadership from './sections/Leadership'
 import Philosophy from './sections/Philosophy'
 import Skills from './sections/Skills'
+import BeyondWork from './sections/BeyondWork'
 import Contact from './sections/Contact'
 
 function App() {
@@ -21,8 +23,10 @@ function App() {
         <Timeline />
         <CaseStudies />
         <Ideas />
+        <Leadership />
         <Philosophy />
         <Skills />
+        <BeyondWork />
         <Contact />
       </main>
     </>
